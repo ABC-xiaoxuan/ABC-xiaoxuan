@@ -1,96 +1,97 @@
 <div align="center">
 
-<!-- 动图头部 -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C7E&center=true&vCenter=true&random=false&width=600&height=70&lines=Hi+there+%F0%9F%91%8B+I'm+xiaoxuan;Welcome+to+my+GitHub!" alt="Typing SVG" />
+# 冬望星 · AI 全栈工程师
 
-<!-- 装饰分隔线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834431-1c43a880-a453-11eb-8a92-9a48632c8c6e.gif" width="100%" />
+**把大模型能力，落进真实业务里。**
+
+<sub>深圳 · 开放机会</sub>
+
+<br />
+
+[![getnurbs.com](https://img.shields.io/badge/Product-getnurbs.com-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://www.getnurbs.com)
+[![Email](https://img.shields.io/badge/Email-dongwangxing%40foxmail.com-2563EB?style=flat-square&logo=maildotru&logoColor=white)](mailto:dongwangxing@foxmail.com)
 
 </div>
 
-## 🙋‍♂️ About Me
+---
 
-```yaml
-name: xiaoxuan
-role: 全栈开发工程师
-focus: Building things that work
-location: Earth 🌍
-currently_learning: Always something new
-```
+## 👋 About Me
 
-- 🔭 我是一名全栈开发工程师，正在维护和构建一些有趣的项目
-- 🌱 持续学习中，对全栈技术保持热情
-- 💬 欢迎一起交流技术、探讨问题
-- ⚡ Fun fact: 代码能跑就别动
+- 🤖 聚焦 **AI Agent 工程** 与全栈开发，近期重点做 Agent 上下文管理与模型缓存优化
+- 🚀 深度使用 **Claude Code / Codex**，覆盖 Web、移动端与后端全链路交付
+- 🌍 [**CodexHost**](https://github.com/BytePioneer-AI/codex-host) 开源贡献者，持续沉淀 AI Coding Agent 扩展与 Skill
+
+---
+
+## 🤝 Open Source Contributions
+
+### [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+
+- [#1302](https://github.com/BytePioneer-AI/codex-host/pull/1302) — `feat(web-extensions)`: 暴露只读活跃会话上下文与 `composer-dock` 扩展区域
+- [#1226](https://github.com/BytePioneer-AI/codex-host/pull/1226) — `fix(opencode)`: 支持恢复含未完成轮次的 v2 会话并跳过基线 diff
+- [#30](https://github.com/BytePioneer-AI/codex-host/pull/30) — `fix`: 支持 Windows Store 启动与 Windows 环境下的 Claude 检测
+
+---
+
+## 🚀 Public Works
+
+| 作品 | 简介 |
+| :--- | :--- |
+| [**getnurbs.com ↗**](https://www.getnurbs.com) | 独立开发的在线创作与转换平台（Python / Flask / React / TypeScript） |
+| [**award-level-web-design ↗**](https://github.com/ABC-xiaoxuan/award-level-web-design) | 面向 AI Coding Agent 的网页设计 Skill，支持 Claude Code / Codex / Cursor 等 30+ 工具 |
+| **CodexHost 扩展套件** | [ch-mcp-hub](https://github.com/ABC-xiaoxuan/ch-mcp-hub)（统一 MCP 控制面板）· [ch-context](https://github.com/ABC-xiaoxuan/ch-context)（上下文与用量洞察）· [git-branch-status](https://github.com/ABC-xiaoxuan/codexhost-git-branch-status)（实时 Git 状态栏）· [archived-sessions](https://github.com/ABC-xiaoxuan/codexhost-archived-sessions)（归档会话管理） |
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 后端语言
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+**AI 工程**
 
-### 前端技术
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Context Engineering](https://img.shields.io/badge/Context%20Engineering-111827?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-111827?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
+![多模态](https://img.shields.io/badge/%E5%A4%9A%E6%A8%A1%E6%80%81-111827?style=flat-square)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI%20SDK-1F2937?style=flat-square)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-1F2937?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-1F2937?style=flat-square)
 
-### 数据库
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+**后端**
 
-### 运维 / 云原生
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-334155?style=flat-square)
 
----
+**前端**
 
-## 📊 GitHub Stats
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue 3](https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
-<div align="center">
+**数据 / 工程**
 
-<img src="https://github-readme-stats.vercel.app/api?username=ABC-xiaoxuan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ABC-xiaoxuan&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABC-xiaoxuan&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<!-- 把下面的链接换成你自己的仓库名 -->
-| 项目 | 描述 | 技术栈 |
-|:---:|:---|:---:|
-| 🔥 [Project-One](https://github.com/ABC-xiaoxuan) | 一句话描述这个项目做了什么 | `Python` `FastAPI` |
-| ⚡ [Project-Two](https://github.com/ABC-xiaoxuan) | 一句话描述这个项目做了什么 | `React` `TypeScript` |
-| 🎯 [Project-Three](https://github.com/ABC-xiaoxuan) | 一句话描述这个项目做了什么 | `Go` `Docker` |
-
----
-
-## 📫 Contact Me
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://your-website.com)
-
-</div>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 <div align="center">
 
-<!-- 底部装饰动图 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834431-1c43a880-a453-11eb-8a92-9a48632c8c6e.gif" width="100%" />
-
-<sub>⭐ From [ABC-xiaoxuan](https://github.com/ABC-xiaoxuan) — Thanks for visiting!</sub>
+💬 欢迎交流技术或合作 · [dongwangxing@foxmail.com](mailto:dongwangxing@foxmail.com)
 
 </div>
